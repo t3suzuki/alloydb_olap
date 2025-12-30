@@ -1,1 +1,0 @@
-sudo docker run --name alloydb -e POSTGRES_PASSWORD=postgres -d google/alloydbomni
