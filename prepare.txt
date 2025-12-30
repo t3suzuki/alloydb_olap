@@ -1,1 +1,7 @@
 sudo apt install postgresql-client
+sudo apt install docker.io
+sudo gpasswd -a tomoya-s docker
+
+https://www.hammerdb.com/download.html から tar.gz を download 展開
+
+./build-tpch.sh を実行。
