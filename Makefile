@@ -4,3 +4,6 @@ run:
 
 psql:
 	psql -h $(PGHOST) -U postgres -p $(PGPORT)
+
+check:
+	psql -h $(PGHOST) -U postgres -p $(PGPORT) -d tpch -c "SELECT * from g_columnar_relations;"
