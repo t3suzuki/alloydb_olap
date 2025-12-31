@@ -1,0 +1,1 @@
+./bin/ycsb.sh load redis -P workloads/workloadc -p "redis.host=localhost" -p "redis.port=6379"
